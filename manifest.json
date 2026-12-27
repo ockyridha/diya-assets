@@ -1,0 +1,350 @@
+{
+ "version": "2026-12-27-hp-baru-tahap163",
+ "generated": "2026-12-27",
+ "files": [
+  {
+   "key": "aphrodite248",
+   "bytes": 76675,
+   "gzip": 57901,
+   "sha256": "a077358ef6ae7cdeba8447f0ca3e7061936bf9589695e233c3a23cc5ee94a03a"
+  },
+  {
+   "key": "babylove217",
+   "bytes": 52160,
+   "gzip": 39478,
+   "sha256": "4a12ba49cc220ca5634d3d2d8af4819a4dad37ca09f4a844379f7aba78ad100b"
+  },
+  {
+   "key": "blackopera241",
+   "bytes": 69464,
+   "gzip": 52478,
+   "sha256": "3a158c53643452c913badff80b2274a5234dfbb39b77616ebfe9a846e8b65bdf"
+  },
+  {
+   "key": "bonfirevanilla246",
+   "bytes": 54649,
+   "gzip": 41286,
+   "sha256": "503bac30ff1c72766a30e49d0b9951042192fa80e4a5e14d0f80631f4a615ff0"
+  },
+  {
+   "key": "cafedrops229",
+   "bytes": 72753,
+   "gzip": 54972,
+   "sha256": "c7b5147a32ddc3db9ad1e249a3bdea505a58efbfa020bb78cc5110d594267718"
+  },
+  {
+   "key": "california199",
+   "bytes": 70094,
+   "gzip": 52828,
+   "sha256": "abc5e549646d4b1b6e25f92f5fc96911b2523c4cba23075875212fc9e32798f8"
+  },
+  {
+   "key": "californiablue216",
+   "bytes": 85427,
+   "gzip": 64406,
+   "sha256": "92afc2cdb26761c848ee8834cf7d237f408716480fab2c748c390189352f2807"
+  },
+  {
+   "key": "californiaclub240",
+   "bytes": 77737,
+   "gzip": 58741,
+   "sha256": "07678ccef9a71389dfff06556793a55f5ff0253bafde9eab0cd91ec2990aceef"
+  },
+  {
+   "key": "conquer170",
+   "bytes": 270313,
+   "gzip": 204639,
+   "sha256": "042929f1b949c519489cc55045c0a75455504ec7d31969a9365e928869cde2e3"
+  },
+  {
+   "key": "constantine212",
+   "bytes": 93086,
+   "gzip": 70322,
+   "sha256": "e65af2746c5f13dcc17164c51e964ec3d9d4a0c44ab1d5efc958ac0e82133523"
+  },
+  {
+   "key": "crimson221",
+   "bytes": 80585,
+   "gzip": 60835,
+   "sha256": "8217120149db08bbc8fce1e86f3acc6a5816981826cdd8e652aa891986779667"
+  },
+  {
+   "key": "css",
+   "bytes": 446260,
+   "gzip": 70562,
+   "sha256": "256d8981a4b4e13332e84be68a36d21d7d0c5d534d0e89824fc8f58b7480a582"
+  },
+  {
+   "key": "cssDesk327",
+   "bytes": 765237,
+   "gzip": 79314,
+   "sha256": "538caa3136032596bffd839f7b93aa5e1e3ff6b77b57f5fad04f3021478ef1bc"
+  },
+  {
+   "key": "darksecret237",
+   "bytes": 73597,
+   "gzip": 55525,
+   "sha256": "49600afd7873e6e778f445dc30cb18e56750a1eccec57a50526403d7efde937c"
+  },
+  {
+   "key": "dreamscape205",
+   "bytes": 68808,
+   "gzip": 51910,
+   "sha256": "fe757cbb0a06da8937566e15296a1befb665a86357b0abb2c962e2c2bfb44184"
+  },
+  {
+   "key": "enchanted218",
+   "bytes": 87492,
+   "gzip": 66089,
+   "sha256": "f1675f824ee49c5e2b4d91ec652fa4bd4ce98e48a47e0a2b2ee7277a30d37a98"
+  },
+  {
+   "key": "glitch213",
+   "bytes": 92980,
+   "gzip": 70226,
+   "sha256": "0f947ab530caa728069429cd42463f94a5595b8463c42bebb7f1d431d3959b9a"
+  },
+  {
+   "key": "hawaiiancrush231",
+   "bytes": 80961,
+   "gzip": 61151,
+   "sha256": "f4a61820bf515669817b445bc8c900661934f0f01a2eb0b5d8489d173e81966f"
+  },
+  {
+   "key": "hpBaruJs",
+   "bytes": 529054,
+   "gzip": 118705,
+   "sha256": "63c092e6f21c6426f965fa3c918244af8a4da93432bd81fb06f0cd5f47c97279"
+  },
+  {
+   "key": "img363",
+   "bytes": 272093,
+   "gzip": 206134,
+   "sha256": "ecc3465e6cb83474c90e29523164d004fb8e1104f118f16725f5afc13ac7ca12"
+  },
+  {
+   "key": "imgHp377",
+   "bytes": 42873,
+   "gzip": 19377,
+   "sha256": "2336ed78d352fba17df76c88cc391a8bc2844c7f612a9fae6434222ad98e8f0d"
+  },
+  {
+   "key": "imperium215",
+   "bytes": 70844,
+   "gzip": 53506,
+   "sha256": "90d9568d3d688a3e23bd858405981a7a0e5a9e645f64037f3749136b10de37a7"
+  },
+  {
+   "key": "inception162",
+   "bytes": 210459,
+   "gzip": 159274,
+   "sha256": "aa7b65232d146d1b548eefcd16c819e53ed37c33e905e33ec16720a547d36365"
+  },
+  {
+   "key": "inferno208",
+   "bytes": 89910,
+   "gzip": 67892,
+   "sha256": "5be66ad2db492c3d7225bccca8d1524f8bda0e46a369b208a354cb8ad5ca44a8"
+  },
+  {
+   "key": "intimateaffair243",
+   "bytes": 93447,
+   "gzip": 70524,
+   "sha256": "0b5a0bce4d2518f0f2608ab45bbb67638dc4c49018c88793c5271f700941ca01"
+  },
+  {
+   "key": "invade245",
+   "bytes": 91296,
+   "gzip": 68998,
+   "sha256": "5e5de050ed0ff01799e8b9ea8d86da4942b307421cea6ea16d704b01f199bd85"
+  },
+  {
+   "key": "js",
+   "bytes": 1301397,
+   "gzip": 344596,
+   "sha256": "a3db8fec2d49ef82308c88c5f61adfe9bc19511c9b91846ad50507b118332a5e"
+  },
+  {
+   "key": "jsDesk327",
+   "bytes": 688602,
+   "gzip": 377281,
+   "sha256": "5ec45a31a5d50e1617a114390ec419f9b0a4502d8177e8aef47768070abfecc5"
+  },
+  {
+   "key": "luminos238",
+   "bytes": 70766,
+   "gzip": 53456,
+   "sha256": "6abcb583fade79dbfe75a563f33a72121c190d6cd023aafa88da2b491c8c8b72"
+  },
+  {
+   "key": "marbella210",
+   "bytes": 60039,
+   "gzip": 45281,
+   "sha256": "98b50476f8f12869df1594af1051b31ad24c6715360fd26eee3fe6fb6cef7d4e"
+  },
+  {
+   "key": "matchalatte225",
+   "bytes": 71150,
+   "gzip": 53751,
+   "sha256": "7b450bf79492a875316d36868da2eb53e0b50849b65802e0a43d0925091b01dc"
+  },
+  {
+   "key": "mayfair234",
+   "bytes": 78838,
+   "gzip": 59525,
+   "sha256": "dfda633fed69762f91427fd022b4e57c78fcbd66b3e67b6bd0e06ca4a822b2f0"
+  },
+  {
+   "key": "milkdrops228",
+   "bytes": 70018,
+   "gzip": 52948,
+   "sha256": "26cff4d20e6fb0466ea71d3633d5ba657e0a534bc6c9c067d727501036543d8c"
+  },
+  {
+   "key": "monaco183",
+   "bytes": 96534,
+   "gzip": 72744,
+   "sha256": "017f4e01212dcec48d1f41a91b07cf2101b17bd1d8db0b8cfbd446dbeae8400e"
+  },
+  {
+   "key": "moroccanvanilla242",
+   "bytes": 43940,
+   "gzip": 33134,
+   "sha256": "36257afa13d57ead8651bf080c50eabf01db0235b69b82d822172140be3dcc57"
+  },
+  {
+   "key": "muskaura232",
+   "bytes": 80217,
+   "gzip": 60524,
+   "sha256": "31fef3e9a1aaa52cfd22f65c76853462b07d904918a30bfd2ad60fa52d340498"
+  },
+  {
+   "key": "nautilus209",
+   "bytes": 64059,
+   "gzip": 48371,
+   "sha256": "75f4b0da1f0dbe0038ba0a74c5517329df80e0be7d0f795bfe2a9448bdaf921d"
+  },
+  {
+   "key": "notes172",
+   "bytes": 1026303,
+   "gzip": 774168,
+   "sha256": "a22ffb2410697eb6e42f804cc6e77c97b8d287e964e421ee6881a4ee3bdf5ca4"
+  },
+  {
+   "key": "ontherocks230",
+   "bytes": 76764,
+   "gzip": 57945,
+   "sha256": "97c08acbca3b5fc381451ae6e37a26267b608e277ebb9091a65d47d0fc036529"
+  },
+  {
+   "key": "penthouse76",
+   "bytes": 118815,
+   "gzip": 89677,
+   "sha256": "767b0fa2068313a3eddd8358f4eabbac3d97b53682b67d1b0c4f43027a49973c"
+  },
+  {
+   "key": "pinkbeach220",
+   "bytes": 52780,
+   "gzip": 39866,
+   "sha256": "5516a3e9befb890c6cc38c1df457b67c722f9449174674c54f657cddbd5c5502"
+  },
+  {
+   "key": "pinkdrops244",
+   "bytes": 74035,
+   "gzip": 55964,
+   "sha256": "ad6eb3b31bc1cf4f6fea8e0e6322ef1264975c3c286e270af682d2ca4489fc4a"
+  },
+  {
+   "key": "reflection185",
+   "bytes": 86348,
+   "gzip": 65292,
+   "sha256": "39c4946ce5b2114c5e0206cd7a42ccc2735dbf83d72f89b2b16da3f75bfb82d3"
+  },
+  {
+   "key": "reflectionsignature236",
+   "bytes": 76365,
+   "gzip": 57608,
+   "sha256": "8451860d4a935ff8b53d9652dc2b26e8aa8925603531eef45f1bb972e38256d1"
+  },
+  {
+   "key": "royalispahan206",
+   "bytes": 89622,
+   "gzip": 67621,
+   "sha256": "3b650aeb1cc20d87f7631334ff563e42a9d0646fb7aa808baab1888f6611c725"
+  },
+  {
+   "key": "satinblanc207",
+   "bytes": 71870,
+   "gzip": 54200,
+   "sha256": "f3d04a1837aa5faa54a19783eda02619e9874fbbd106caa864f83603aeea170c"
+  },
+  {
+   "key": "silentwhisper214",
+   "bytes": 64110,
+   "gzip": 48379,
+   "sha256": "e8de016f1dcac62acaee34555fec4facf8afeac8c66fcda783b1dbdcafe75a79"
+  },
+  {
+   "key": "slowliving224",
+   "bytes": 99313,
+   "gzip": 75020,
+   "sha256": "ff56e5122c093a06c54974ea7d3cc828c83b673be5ddea62566dc0f18ae0f8f1"
+  },
+  {
+   "key": "softhour247",
+   "bytes": 101774,
+   "gzip": 76848,
+   "sha256": "5e6c0affee984bfaf5239e45fd59c8adf866f59d698efe4b13785e771c0b392a"
+  },
+  {
+   "key": "sorrento219",
+   "bytes": 52678,
+   "gzip": 39797,
+   "sha256": "da1766f297715b829d90f5dd9f18e4a3251d425d33ed9356aff8dca36ca6240d"
+  },
+  {
+   "key": "sparklingrose239",
+   "bytes": 56235,
+   "gzip": 42417,
+   "sha256": "a0d47044725ee6491bdacb6bcdd665e3236e9dcd968743ac314e462d6a3ac250"
+  },
+  {
+   "key": "tante129",
+   "bytes": 1996,
+   "gzip": 1205,
+   "sha256": "8ec0377d0324699fa8f5f14730a2f19dd1aee7685d8089146e98b38c8a721c78"
+  },
+  {
+   "key": "untamed211",
+   "bytes": 75683,
+   "gzip": 57117,
+   "sha256": "cd07cb99126ed7fb16801bdbbc188f61188f514bb5e8e17f3436c4294c70c242"
+  },
+  {
+   "key": "utopia235",
+   "bytes": 94285,
+   "gzip": 71206,
+   "sha256": "6263446a81076a36f44e46ce0250f380baa404dc23b928541462193be45f40a3"
+  },
+  {
+   "key": "vanillaclouds226",
+   "bytes": 62151,
+   "gzip": 46986,
+   "sha256": "0b9713aa2f209674c76111fd140617abd2288251f7aae49b9dcc4b86863f1c97"
+  },
+  {
+   "key": "version",
+   "bytes": 29,
+   "gzip": 49,
+   "sha256": "0d8a11504b141af291f9f263b511e4acc8aa4aaf11cf8e67e4a95c35478fad13"
+  },
+  {
+   "key": "verve227",
+   "bytes": 91387,
+   "gzip": 69056,
+   "sha256": "5f05a1cea95e52ba79fca9b3fb98d9b0a6dbbbc0805c3be032d5b67aa8d7db3c"
+  }
+ ],
+ "total_bytes": 9016357,
+ "total_gzip": 4969105
+}
