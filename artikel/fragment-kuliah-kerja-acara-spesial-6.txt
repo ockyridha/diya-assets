@@ -1,0 +1,331 @@
+<div class="diya-seni-keharuman">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+.diya-seni-keharuman{--alabaster:#FAF8F5;--ivory:#F4F0EA;--champagne:#D4C5B2;--espresso:#1A1A1A;--taupe:#6B635B;--stone:#EAE4DC;position:relative;isolation:isolate;overflow:clip;background:var(--alabaster);color:var(--espresso);font-family:'Plus Jakarta Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6}
+.diya-seni-keharuman *,.diya-seni-keharuman *::before,.diya-seni-keharuman *::after{box-sizing:border-box;min-width:0}
+.diya-seni-keharuman::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E")}
+.diya-seni-keharuman>*{position:relative;z-index:1}
+.diya-seni-keharuman img{display:block;max-width:100%}
+.diya-seni-keharuman a{color:inherit}
+.diya-seni-keharuman .dsk-wrap{width:min(100%,1280px);margin:0 auto;padding-left:24px;padding-right:24px}
+.diya-seni-keharuman .dsk-masthead{border-bottom:1px solid var(--stone);background:rgba(250,248,245,.92)}
+.diya-seni-keharuman .dsk-masthead-inner{min-height:80px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px}
+.diya-seni-keharuman .dsk-edition{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--taupe);font-weight:500}
+.diya-seni-keharuman .dsk-brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(24px,3vw,32px);letter-spacing:.18em;font-weight:500;text-align:center;text-decoration:none;white-space:nowrap}
+.diya-seni-keharuman .dsk-nav{display:flex;justify-content:flex-end;gap:28px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.diya-seni-keharuman .dsk-nav a{position:relative;text-decoration:none;padding:6px 0}
+.diya-seni-keharuman .dsk-nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--espresso);transition:width .3s ease}
+.diya-seni-keharuman .dsk-nav a:hover::after,.diya-seni-keharuman .dsk-nav a:focus-visible::after{width:100%}
+.diya-seni-keharuman .dsk-hero{padding-top:64px;padding-bottom:72px}
+.diya-seni-keharuman .dsk-hero-copy{text-align:center;max-width:920px;margin:0 auto 52px}
+.diya-seni-keharuman .dsk-eyebrow{margin:0 0 24px;font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--taupe);font-weight:500}
+.diya-seni-keharuman h1,.diya-seni-keharuman h2,.diya-seni-keharuman h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--espresso)}
+.diya-seni-keharuman h1{margin:0 0 24px;font-size:clamp(44px,6vw,83px);line-height:1.08;letter-spacing:-.01em;font-weight:300}
+.diya-seni-keharuman h1 em,.diya-seni-keharuman h2 em{font-style:italic}
+.diya-seni-keharuman .dsk-dek{max-width:700px;margin:0 auto 30px;font-size:16px;line-height:1.75;color:var(--taupe);font-weight:300}
+.diya-seni-keharuman .dsk-meta{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--taupe)}
+.diya-seni-keharuman .dsk-meta strong{color:var(--espresso);font-weight:500}
+.diya-seni-keharuman .dsk-dot{width:4px;height:4px;border-radius:50%;background:var(--champagne)}
+.diya-seni-keharuman .dsk-img-frame{position:relative;overflow:hidden;background:linear-gradient(135deg,#EAE4DC,#DCD4C8);border-radius:2px}
+.diya-seni-keharuman .dsk-img-frame img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+.diya-seni-keharuman .dsk-img-frame:hover img{transform:scale(1.04)}
+.diya-seni-keharuman .dsk-hero-photo{aspect-ratio:21/9;box-shadow:0 1px 3px rgba(26,26,26,.08)}
+.diya-seni-keharuman .dsk-photo-credit{position:absolute;right:20px;bottom:16px;padding:4px 12px;background:rgba(250,248,245,.82);backdrop-filter:blur(4px);font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.diya-seni-keharuman .dsk-intro{max-width:760px;margin:0 auto;padding:64px 24px 72px}
+.diya-seni-keharuman .dsk-rule{width:48px;height:1px;background:var(--champagne);margin:0 auto 48px}
+.diya-seni-keharuman .dsk-rule.bottom{margin:48px auto 0}
+.diya-seni-keharuman .dsk-intro p{margin:0 0 24px;font-size:17px;line-height:1.9;color:rgba(26,26,26,.9);font-weight:300}
+.diya-seni-keharuman .dsk-intro p:last-of-type{margin-bottom:0}
+.diya-seni-keharuman .dsk-dropcap::first-letter{font-family:'Cormorant Garamond',Georgia,serif;float:left;font-size:72px;line-height:.78;padding:6px 12px 0 0;font-weight:400}
+.diya-seni-keharuman .dsk-chapter{padding-top:88px;padding-bottom:88px;scroll-margin-top:112px}
+.diya-seni-keharuman .dsk-chapter-grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.diya-seni-keharuman .dsk-chapter-grid.reverse{grid-template-columns:7fr 5fr}
+.diya-seni-keharuman .dsk-editorial{position:sticky;top:112px}
+.diya-seni-keharuman .dsk-number{display:block;margin-bottom:16px;font-family:'Cormorant Garamond',Georgia,serif;font-size:72px;line-height:1;font-weight:300;color:var(--champagne)}
+.diya-seni-keharuman .dsk-kicker{margin:0 0 12px;font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--taupe);font-weight:500}
+.diya-seni-keharuman .dsk-editorial h2{margin:0 0 20px;font-size:clamp(40px,4.5vw,54px);line-height:1.12;font-weight:400}
+.diya-seni-keharuman .dsk-editorial-copy{margin:0 0 32px;font-size:15px;line-height:1.75;color:var(--taupe);font-weight:300}
+.diya-seni-keharuman .dsk-product-photo{aspect-ratio:1/1}
+.diya-seni-keharuman .dsk-product{padding-top:80px}
+.diya-seni-keharuman .dsk-second-photo{margin-top:28px!important}.diya-seni-keharuman .dsk-product-card+.dsk-product-card{margin-top:56px}.diya-seni-keharuman .dsk-coming-soon{opacity:.45;pointer-events:none;letter-spacing:.08em!important;white-space:nowrap}
+.diya-seni-keharuman .dsk-product-card{border-top:1px solid var(--stone);padding-top:32px}
+.diya-seni-keharuman .dsk-product-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.diya-seni-keharuman .dsk-brand-label{margin:0 0 4px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--taupe);font-weight:500}
+.diya-seni-keharuman .dsk-product h3{margin:0;font-size:clamp(30px,3.5vw,38px);line-height:1.15;font-weight:500}
+.diya-seni-keharuman .dsk-chip{padding:5px 12px;border:1px solid var(--stone);border-radius:999px;background:var(--ivory);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--taupe);white-space:nowrap}
+.diya-seni-keharuman .dsk-product-copy{margin:0 0 20px;font-size:14px;line-height:1.75;color:rgba(26,26,26,.85);font-weight:300}
+.diya-seni-keharuman .dsk-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 24px;padding:16px 20px;background:rgba(244,240,234,.72);border:1px solid rgba(234,228,220,.65);border-radius:2px}
+.diya-seni-keharuman .dsk-notes dt{margin-bottom:4px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe)}
+.diya-seni-keharuman .dsk-notes dd{margin:0;font-size:12px;line-height:1.55;font-weight:500;overflow-wrap:anywhere}
+.diya-seni-keharuman .dsk-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.diya-seni-keharuman .dsk-actions a,.diya-seni-keharuman .dsk-actions span{display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px 16px;border:1px solid var(--espresso);font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;text-align:center;text-decoration:none;transition:background .25s ease,color .25s ease}
+.diya-seni-keharuman .dsk-actions .dsk-shopee{background:var(--espresso);color:var(--alabaster)}
+.diya-seni-keharuman .dsk-actions .dsk-blibli{background:transparent;color:var(--espresso)}
+.diya-seni-keharuman .dsk-actions a:hover,.diya-seni-keharuman .dsk-actions a:focus-visible{background:var(--champagne);color:var(--espresso)}
+.diya-seni-keharuman .dsk-quote{margin:32px 0;padding:96px 24px;background:var(--ivory);border-top:1px solid rgba(234,228,220,.85);border-bottom:1px solid rgba(234,228,220,.85);text-align:center}
+.diya-seni-keharuman .dsk-quote svg{width:32px;height:32px;margin:0 auto 24px;color:var(--champagne)}
+.diya-seni-keharuman .dsk-quote blockquote{max-width:920px;margin:0 auto 24px;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(30px,3.8vw,48px);line-height:1.35;font-style:italic}
+.diya-seni-keharuman .dsk-quote cite{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--taupe);font-style:normal;font-weight:500}
+.diya-seni-keharuman [data-diya-baca-juga385]{width:min(100%,1280px);margin:0 auto;padding:0 24px}
+.diya-seni-keharuman .dsk-guide{padding:88px 0;background:rgba(244,240,234,.62);border-top:1px solid var(--stone);scroll-margin-top:112px}
+.diya-seni-keharuman .dsk-section-head{text-align:center;margin-bottom:56px}
+.diya-seni-keharuman .dsk-section-head .dsk-kicker{margin-bottom:12px}
+.diya-seni-keharuman .dsk-section-head h2{margin:0;font-size:clamp(34px,4vw,44px);line-height:1.2;font-weight:400}
+.diya-seni-keharuman .dsk-guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1080px;margin:0 auto}
+.diya-seni-keharuman .dsk-guide-card{padding:32px;background:var(--alabaster);border:1px solid var(--stone);border-radius:2px}
+.diya-seni-keharuman .dsk-guide-card .dsk-guide-num{display:block;margin-bottom:8px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#A98F6D;font-weight:600}
+.diya-seni-keharuman .dsk-guide-card h3{margin:0 0 16px;font-size:27px;line-height:1.2;font-weight:500}
+.diya-seni-keharuman .dsk-guide-card ul{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid var(--stone)}
+.diya-seni-keharuman .dsk-guide-card li{display:flex;justify-content:space-between;gap:16px;padding:6px 0;font-size:12px;color:var(--taupe);font-weight:300}
+.diya-seni-keharuman .dsk-guide-card strong{color:var(--espresso);font-weight:500;text-align:right}
+.diya-seni-keharuman .dsk-notes-editor{padding-top:96px;padding-bottom:96px}
+.diya-seni-keharuman .dsk-editor-head{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:56px;padding-bottom:24px;border-bottom:1px solid var(--stone)}
+.diya-seni-keharuman .dsk-editor-head h2{margin:0;font-size:clamp(34px,4vw,44px);line-height:1.2;font-weight:400}
+.diya-seni-keharuman .dsk-editor-head p{margin:0;font-size:12px;color:var(--taupe);font-weight:300;text-align:right}
+.diya-seni-keharuman .dsk-tip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.diya-seni-keharuman .dsk-tip-num{display:block;margin-bottom:12px;font-family:'Cormorant Garamond',Georgia,serif;font-size:38px;line-height:1;font-weight:300;color:var(--champagne)}
+.diya-seni-keharuman .dsk-tip h3{margin:0 0 12px;font-family:'Plus Jakarta Sans',Arial,sans-serif;font-size:14px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.diya-seni-keharuman .dsk-tip p{margin:0;font-size:14px;line-height:1.75;color:var(--taupe);font-weight:300}
+.diya-seni-keharuman .dsk-closing{padding:80px 0 48px;background:var(--espresso);color:var(--alabaster)}
+.diya-seni-keharuman .dsk-closing-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;padding-bottom:64px;border-bottom:1px solid rgba(250,248,245,.15)}
+.diya-seni-keharuman .dsk-closing-brand{display:block;margin-bottom:16px;font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;letter-spacing:.2em;text-decoration:none}
+.diya-seni-keharuman .dsk-closing p{max-width:440px;margin:0;font-size:12px;line-height:1.75;color:rgba(250,248,245,.72);font-weight:300}
+.diya-seni-keharuman .dsk-closing .dsk-kicker{color:var(--champagne);margin-bottom:16px}
+.diya-seni-keharuman .dsk-closing-links{display:flex;flex-wrap:wrap;gap:12px}
+.diya-seni-keharuman .dsk-closing-links a{padding:10px 16px;border:1px solid rgba(250,248,245,.4);font-size:10px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+.diya-seni-keharuman .dsk-disclosure{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:32px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(250,248,245,.55)}
+@media(max-width:1024px){
+.diya-seni-keharuman .dsk-wrap{padding-left:20px;padding-right:20px}
+.diya-seni-keharuman .dsk-masthead-inner{grid-template-columns:1fr auto;min-height:72px}
+.diya-seni-keharuman .dsk-edition{display:none}
+.diya-seni-keharuman .dsk-brand{text-align:left}
+.diya-seni-keharuman .dsk-nav{gap:18px}
+.diya-seni-keharuman .dsk-chapter-grid{grid-template-columns:42fr 58fr;gap:36px}
+.diya-seni-keharuman .dsk-chapter-grid.reverse{grid-template-columns:58fr 42fr;gap:36px}
+.diya-seni-keharuman .dsk-product{padding-top:56px}
+.diya-seni-keharuman .dsk-guide-grid,.diya-seni-keharuman .dsk-tip-grid{gap:24px}
+}
+@media(max-width:767px){
+.diya-seni-keharuman .dsk-wrap{padding-left:16px;padding-right:16px}
+.diya-seni-keharuman .dsk-masthead-inner{display:block;padding-top:18px}
+.diya-seni-keharuman .dsk-brand{display:block;text-align:center}
+.diya-seni-keharuman .dsk-nav{justify-content:flex-start;gap:22px;overflow-x:auto;padding:14px 2px 16px;scrollbar-width:none}
+.diya-seni-keharuman .dsk-nav::-webkit-scrollbar{display:none}
+.diya-seni-keharuman .dsk-nav a{white-space:nowrap}
+.diya-seni-keharuman .dsk-hero{padding-top:44px;padding-bottom:52px}
+.diya-seni-keharuman .dsk-hero-copy{margin-bottom:40px}
+.diya-seni-keharuman .dsk-dek{font-size:15px}
+.diya-seni-keharuman .dsk-hero-photo{aspect-ratio:16/10}
+.diya-seni-keharuman .dsk-photo-credit{right:12px;bottom:12px}
+.diya-seni-keharuman .dsk-intro{padding:52px 20px 60px}
+.diya-seni-keharuman .dsk-intro p{font-size:16px}
+.diya-seni-keharuman .dsk-chapter{padding-top:64px;padding-bottom:64px}
+.diya-seni-keharuman .dsk-chapter-grid,.diya-seni-keharuman .dsk-chapter-grid.reverse{display:block}
+.diya-seni-keharuman .dsk-editorial{position:static}
+.diya-seni-keharuman .dsk-number{font-size:60px}
+.diya-seni-keharuman .dsk-product{padding-top:40px}
+.diya-seni-keharuman .dsk-quote{padding:72px 20px}
+.diya-seni-keharuman [data-diya-baca-juga385]{padding:0 16px}
+.diya-seni-keharuman .dsk-guide{padding:64px 0}
+.diya-seni-keharuman .dsk-guide-grid,.diya-seni-keharuman .dsk-tip-grid{grid-template-columns:1fr}
+.diya-seni-keharuman .dsk-notes-editor{padding-top:72px;padding-bottom:72px}
+.diya-seni-keharuman .dsk-editor-head{display:block}
+.diya-seni-keharuman .dsk-editor-head p{margin-top:12px;text-align:left}
+.diya-seni-keharuman .dsk-closing-grid{grid-template-columns:1fr;gap:40px}
+}
+@media(max-width:560px){
+.diya-seni-keharuman h1{font-size:clamp(40px,13vw,54px)}
+.diya-seni-keharuman .dsk-notes{grid-template-columns:1fr;gap:12px}
+.diya-seni-keharuman .dsk-actions a,.diya-seni-keharuman .dsk-actions span{padding-left:8px;padding-right:8px;letter-spacing:.14em}
+.diya-seni-keharuman .dsk-guide-card{padding:26px 22px}
+}
+@media(max-height:520px) and (orientation:landscape){
+.diya-seni-keharuman .dsk-editorial{position:static}
+.diya-seni-keharuman .dsk-hero{padding-top:36px}
+.diya-seni-keharuman .dsk-chapter{padding-top:56px;padding-bottom:56px}
+}
+@media(prefers-reduced-motion:reduce){.diya-seni-keharuman .dsk-img-frame img,.diya-seni-keharuman .dsk-nav a::after{transition:none}}
+</style>
+
+<header class="dsk-masthead">
+  <div class="dsk-wrap dsk-masthead-inner">
+    <div class="dsk-edition">Edisi Januari 2027</div>
+    <a class="dsk-brand" href="https://www.diyacollection.biz.id/#artikel">DIYA COLLECTION</a>
+    <nav class="dsk-nav" aria-label="Isi artikel">
+      <a href="#kuliah">Kuliah</a>
+      <a href="#kerja">Kerja</a>
+      <a href="#acara-spesial">Acara Spesial</a>
+      <a href="#panduan">Panduan</a>
+    </nav>
+  </div>
+</header>
+
+<section class="dsk-wrap dsk-hero">
+  <div class="dsk-hero-copy">
+    <p class="dsk-eyebrow">Beauty &amp; Fragrance</p>
+    <h1>Seni Keharuman: <em>Panduan Parfum</em> untuk Kuliah, Kerja, dan Acara Spesial</h1>
+    <p class="dsk-dek">Dari pagi di lorong kampus, ketenangan ruang rapat, hingga makan malam yang berkesan—temukan aroma yang menjadi tanda tangan tak kasatmata kamu.</p>
+    <div class="dsk-meta"><span>Oleh <strong>Beauty Journal</strong></span><span class="dsk-dot"></span><span>7 Menit Baca</span></div>
+  </div>
+  <figure class="dsk-img-frame dsk-hero-photo" style="margin:0">
+    <img src="media-generation-premium-beauty-magazine-editor-0-4c6d3d63-ae5d-4372-a455-03f363e4be61.webp" alt="Banner editorial rekomendasi parfum untuk kuliah, kerja, dan acara spesial">
+    <figcaption class="dsk-photo-credit">Diya Collection</figcaption>
+  </figure>
+</section>
+
+<section class="dsk-intro">
+  <div class="dsk-rule"></div>
+  <p class="dsk-dropcap">Parfum bukan sekadar aksesori penutup sebelum kamu melangkah keluar pintu. Ia adalah memori yang dibotolkan, sebuah pengenalan diri yang tiba lebih dulu sebelum kamu sempat mengucapkan sepatah kata pun. Memilih wewangian yang tepat untuk setiap suasana adalah bentuk perawatan diri yang paling intim.</p>
+  <p>Kali ini, enam parfum lokal dipilih, dua untuk tiap babak hari: kesegaran cerah untuk kuliah, keanggunan terukur untuk bekerja, dan daya pikat hangat saat acara spesial tiba. Pilihan ini konsisten dengan rekomendasi Diya Collection sebelumnya untuk kondisi yang sama.</p>
+  <div class="dsk-rule bottom"></div>
+</section>
+
+<section id="kuliah" class="dsk-wrap dsk-chapter">
+  <div class="dsk-chapter-grid">
+    <div class="dsk-editorial">
+      <span class="dsk-number">01</span>
+      <p class="dsk-kicker">Bab Pertama — Pagi &amp; Siang</p>
+      <h2>Kuliah &amp; <em>Kampus</em></h2>
+      <p class="dsk-editorial-copy">Ringan, segar, dan <em>effortless</em>. Aroma untuk ruang kelas harus terasa bersih dan mengundang senyum, tanpa mendominasi perpustakaan atau ruang diskusi.</p>
+      <figure class="dsk-img-frame dsk-product-photo" style="margin:0"><img src="mykonos-california-signature-pilihan-febri.jpg" alt="Botol asli Mykonos California Signature dengan lemon, leci, lavender, dan batu hitam" loading="lazy"></figure><figure class="dsk-img-frame dsk-product-photo dsk-second-photo" style="margin:0"><img src="velixir-ether-asli-terbaik.jpg" alt="Botol asli Velixir Ether dengan bunga putih dan langit biru" loading="lazy"></figure>
+    </div>
+    <div class="dsk-product">
+      <article class="dsk-product-card">
+        <div class="dsk-product-head">
+          <div><p class="dsk-brand-label">Mykonos</p><h3>California Signature</h3></div>
+          <span class="dsk-chip">Fresh Cerah</span>
+        </div>
+        <p class="dsk-product-copy">Mandarin orange dan lemon membuka aroma dengan cerah, lalu lychee yang juicy bertemu rosemary, cardamom, lavender, geranium, dan aquatic notes. Di akhir, tonka bean, teak wood, dan vetiver memberi kesan rapi yang tetap santai untuk kuliah dan kerja santai.</p>
+        <dl class="dsk-notes">
+          <div><dt>Top</dt><dd>Mandarin Orange, Lemon</dd></div>
+          <div><dt>Middle</dt><dd>Lychee, Rosemary, Cardamom, Lavender, Geranium, Aquatic Notes</dd></div>
+          <div><dt>Base</dt><dd>Tonka Bean, Teak Wood, Vetiver</dd></div>
+        </dl>
+        <div class="dsk-actions">
+          <a class="dsk-shopee" href="https://s.shopee.co.id/7KzDkt8rGW" target="_blank" rel="sponsored nofollow noopener">Shopee</a>
+          <a class="dsk-blibli" href="https://s.blibli.com/GNtk/af6uq6ie" target="_blank" rel="sponsored nofollow noopener">Blibli</a>
+        </div>
+      </article><article class="dsk-product-card"><div class="dsk-product-head"><div><p class="dsk-brand-label">Velixir</p><h3>Ether</h3></div><span class="dsk-chip">Fresh Bersih</span></div><p class="dsk-product-copy">Aldehydes dan neroli memberi kesan bersih seperti baru mandi, lalu violet, jasmine, dan rose terasa lembut. Musk, ambroxan, dan cashmeran menutupnya rapi untuk pagi kuliah yang padat.</p><dl class="dsk-notes"><div><dt>Top</dt><dd>Aldehydes, Neroli</dd></div><div><dt>Middle</dt><dd>Violet, Jasmine, Rose</dd></div><div><dt>Base</dt><dd>Musk, Ambroxan, Cashmeran</dd></div></dl><div class="dsk-actions"><a class="dsk-shopee" href="https://s.shopee.co.id/7fcJGRonUP" target="_blank" rel="sponsored nofollow noopener">Shopee</a><span class="dsk-blibli dsk-coming-soon" aria-disabled="true">Blibli · Coming Soon</span></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="dsk-quote">
+  <svg fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg>
+  <blockquote>“Parfum adalah seni yang membuat ingatan berbicara jauh setelah kamu meninggalkan ruangan.”</blockquote>
+  <cite>— Catatan Editorial Diya Collection</cite>
+</section>
+
+<div data-diya-baca-juga385="tengah"></div>
+
+<section id="kerja" class="dsk-wrap dsk-chapter">
+  <div class="dsk-chapter-grid reverse">
+    <div class="dsk-product">
+      <article class="dsk-product-card">
+        <div class="dsk-product-head">
+          <div><p class="dsk-brand-label">HMNS</p><h3>Farhampton</h3></div>
+          <span class="dsk-chip">Rapi &amp; Elegan</span>
+        </div>
+        <p class="dsk-product-copy">Bergamot dan ripe fruit memberi bukaan segar yang matang. Lavender dan orange blossom membuatnya terasa bersih serta profesional, lalu labdanum, cedarwood, dan tonka beans menutupnya dengan hangat yang terukur untuk kantor dan pertemuan penting.</p>
+        <dl class="dsk-notes">
+          <div><dt>Top</dt><dd>Bergamot, Ripe Fruit</dd></div>
+          <div><dt>Middle</dt><dd>Lavender, Orange Blossom</dd></div>
+          <div><dt>Base</dt><dd>Labdanum, Cedarwood, Tonka Beans</dd></div>
+        </dl>
+        <div class="dsk-actions">
+          <a class="dsk-shopee" href="https://s.shopee.co.id/7KznKLuPWL" target="_blank" rel="sponsored nofollow noopener">Shopee</a>
+          <a class="dsk-blibli" href="https://s.blibli.com/GNtk/zmute9wq" target="_blank" rel="sponsored nofollow noopener">Blibli</a>
+        </div>
+      </article><article class="dsk-product-card"><div class="dsk-product-head"><div><p class="dsk-brand-label">Project 1945</p><h3>The Great Batavia</h3></div><span class="dsk-chip">Fresh Ringan</span></div><p class="dsk-product-copy">Apple, lemon, watermelon, dan spearmint terasa ringan untuk aktivitas padat. Lavender, clove Indonesia, geranium, dan elemi memberi kesan profesional, lalu patchouli Indonesia, vanilla, tonka bean, dan moss menutupnya hangat.</p><dl class="dsk-notes"><div><dt>Top</dt><dd>Apple, Lemon, Watermelon, Spearmint</dd></div><div><dt>Middle</dt><dd>Lavender, Clove Indonesia, Geranium, Elemi</dd></div><div><dt>Base</dt><dd>Patchouli Indonesia, Vanilla, Tonka Bean, Moss</dd></div></dl><div class="dsk-actions"><a class="dsk-shopee" href="https://s.shopee.co.id/7pw3rHQcbI" target="_blank" rel="sponsored nofollow noopener">Shopee</a><a class="dsk-blibli" href="https://s.blibli.com/GNtk/bow63nqu" target="_blank" rel="sponsored nofollow noopener">Blibli</a></div></article>
+    </div>
+    <div class="dsk-editorial">
+      <span class="dsk-number">02</span>
+      <p class="dsk-kicker">Bab Kedua — Ruang Rapat &amp; Karier</p>
+      <h2>Kerja &amp; <em>Profesional</em></h2>
+      <p class="dsk-editorial-copy">Rapi, elegan, dan berwibawa. Wewangian kantor terbaik memancarkan kompetensi dan ketenangan tanpa mengganggu rekan kerja di samping kamu.</p>
+      <figure class="dsk-img-frame dsk-product-photo" style="margin:0"><img src="hmns-farhampton-asli.webp" alt="Botol asli HMNS Farhampton dengan apel merah, lavender, jeruk nipis, dan kayu" loading="lazy"></figure><figure class="dsk-img-frame dsk-product-photo dsk-second-photo" style="margin:0"><img src="project-1945-the-great-batavia-asli-terbaik.jpg" alt="Botol asli Project 1945 The Great Batavia di antara kayu" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="acara-spesial" class="dsk-wrap dsk-chapter">
+  <div class="dsk-chapter-grid">
+    <div class="dsk-editorial">
+      <span class="dsk-number">03</span>
+      <p class="dsk-kicker">Bab Ketiga — Sore &amp; Perayaan</p>
+      <h2>Acara <em>Spesial</em></h2>
+      <p class="dsk-editorial-copy">Memikat, hangat, dan tak terlupakan. Saat matahari mulai turun, aroma floral yang lembut dan kayu hangat memberi kesan elegan untuk makan malam atau perayaan.</p>
+      <figure class="dsk-img-frame dsk-product-photo" style="margin:0"><img src="hmns-sore-eterna-asli-terbaik.jpg" alt="Botol asli HMNS SORE Eterna dengan background gradasi ungu dan peach" loading="lazy"></figure><figure class="dsk-img-frame dsk-product-photo dsk-second-photo" style="margin:0"><img src="mykonos-monaco-royale-pilihan-febri.webp" alt="Botol asli Mykonos Monaco Royale dengan melon, bunga putih, dan kota malam" loading="lazy"></figure>
+    </div>
+    <div class="dsk-product">
+      <article class="dsk-product-card">
+        <div class="dsk-product-head">
+          <div><p class="dsk-brand-label">HMNS</p><h3>SORE Eterna</h3></div>
+          <span class="dsk-chip">Fresh Elegan</span>
+        </div>
+        <p class="dsk-product-copy">Bergamot, orange, dan petit grain terasa segar di awal. Ylang-ylang, rose, dan peach memberi kelembutan floral, kemudian cedarwood, musk, dan sandalwood menghadirkan akhir yang hangat untuk sore sampai malam.</p>
+        <dl class="dsk-notes">
+          <div><dt>Top</dt><dd>Bergamot, Orange, Petit Grain</dd></div>
+          <div><dt>Middle</dt><dd>Ylang-ylang, Rose, Peach</dd></div>
+          <div><dt>Base</dt><dd>Cedarwood, Musk, Sandalwood</dd></div>
+        </dl>
+        <div class="dsk-actions">
+          <a class="dsk-shopee" href="https://s.shopee.co.id/A00YRUPuvT" target="_blank" rel="sponsored nofollow noopener">Shopee</a>
+          <a class="dsk-blibli" href="https://s.blibli.com/GNtk/mt5hpcy8" target="_blank" rel="sponsored nofollow noopener">Blibli</a>
+        </div>
+      </article><article class="dsk-product-card"><div class="dsk-product-head"><div><p class="dsk-brand-label">Mykonos</p><h3>Monaco Royale</h3></div><span class="dsk-chip">Elegan & Maskulin</span></div><p class="dsk-product-copy">Pear, melon, dan green notes membuka aroma segar yang mewah. Soft wood dan cedarwood memberi kesan maskulin terukur, lalu moss, caramel, dan musk menghadirkan akhir hangat untuk malam spesial.</p><dl class="dsk-notes"><div><dt>Top</dt><dd>Pear, Melon, Green Notes</dd></div><div><dt>Middle</dt><dd>Soft Wood, Cedarwood</dd></div><div><dt>Base</dt><dd>Moss, Caramel, Musk</dd></div></dl><div class="dsk-actions"><a class="dsk-shopee" href="https://s.shopee.co.id/1152Dude34?share_channel_code=1" target="_blank" rel="sponsored nofollow noopener">Shopee</a><a class="dsk-blibli" href="https://s.blibli.com/GNtk/apohm2z2" target="_blank" rel="sponsored nofollow noopener">Blibli</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="panduan" class="dsk-guide">
+  <div class="dsk-wrap">
+    <div class="dsk-section-head">
+      <p class="dsk-kicker">Ringkasan Kurasi</p>
+      <h2>Panduan Cepat Memilih Aroma</h2>
+    </div>
+    <div class="dsk-guide-grid">
+      <article class="dsk-guide-card">
+        <span class="dsk-guide-num">01 / Kampus</span><h3>California Signature</h3>
+        <ul><li><span>Karakter</span><strong>Cerah &amp; segar</strong></li><li><span>Kesan</span><strong>Santai, bersih</strong></li><li><span>Waktu</span><strong>Pagi–siang</strong></li><li><span>Semprot</span><strong>3–5 kali</strong></li></ul>
+      </article>
+      <article class="dsk-guide-card">
+        <span class="dsk-guide-num">02 / Kantor</span><h3>Farhampton</h3>
+        <ul><li><span>Karakter</span><strong>Rapi &amp; hangat</strong></li><li><span>Kesan</span><strong>Profesional</strong></li><li><span>Waktu</span><strong>Jam kerja</strong></li><li><span>Semprot</span><strong>2–3 kali</strong></li></ul>
+      </article>
+      <article class="dsk-guide-card">
+        <span class="dsk-guide-num">03 / Malam</span><h3>SORE Eterna</h3>
+        <ul><li><span>Karakter</span><strong>Floral &amp; woody</strong></li><li><span>Kesan</span><strong>Elegan, hangat</strong></li><li><span>Waktu</span><strong>Sore–malam</strong></li><li><span>Semprot</span><strong>2–3 kali</strong></li></ul>
+      </article><article class="dsk-guide-card"><span class="dsk-guide-num">01 / Kampus</span><h3>Ether</h3><ul><li><span>Karakter</span><strong>Bersih &amp; musky</strong></li><li><span>Kesan</span><strong>Rapi, segar</strong></li><li><span>Waktu</span><strong>Pagi</strong></li><li><span>Semprot</span><strong>3–5 kali</strong></li></ul></article><article class="dsk-guide-card"><span class="dsk-guide-num">02 / Kantor</span><h3>The Great Batavia</h3><ul><li><span>Karakter</span><strong>Ringan &amp; fresh</strong></li><li><span>Kesan</span><strong>Aktif, profesional</strong></li><li><span>Waktu</span><strong>Jam kerja</strong></li><li><span>Semprot</span><strong>3–4 kali</strong></li></ul></article><article class="dsk-guide-card"><span class="dsk-guide-num">03 / Malam</span><h3>Monaco Royale</h3><ul><li><span>Karakter</span><strong>Buah &amp; woody</strong></li><li><span>Kesan</span><strong>Elegan, maskulin</strong></li><li><span>Waktu</span><strong>Malam</strong></li><li><span>Semprot</span><strong>2–3 kali</strong></li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="dsk-wrap dsk-notes-editor">
+  <div class="dsk-editor-head">
+    <div><p class="dsk-kicker">Catatan Editor</p><h2>Rahasia Parfum Nyaman di Iklim Tropis</h2></div>
+    <p>Khusus untuk cuaca panas dan lembap seperti Indonesia</p>
+  </div>
+  <div class="dsk-tip-grid">
+    <article class="dsk-tip"><span class="dsk-tip-num">I.</span><h3>Lembapkan Kulit Terlebih Dahulu</h3><p>Kulit yang kering membuat aroma lebih cepat menguap. Gunakan pelembap tanpa aroma pada titik nadi sebelum menyemprotkan parfum.</p></article>
+    <article class="dsk-tip"><span class="dsk-tip-num">II.</span><h3>Jangan Menggosok</h3><p>Menggosok pergelangan tangan dapat mengubah bukaan aroma yang halus. Biarkan parfum mengering secara alami.</p></article>
+    <article class="dsk-tip"><span class="dsk-tip-num">III.</span><h3>Sesuaikan dengan Ruang</h3><p>Di kelas dan ruang rapat, mulai dari semprotan secukupnya. Tambahkan hanya bila aroma terasa terlalu tipis di kulitmu.</p></article>
+  </div>
+</section>
+
+<footer class="dsk-closing">
+  <div class="dsk-wrap">
+    <div class="dsk-closing-grid">
+      <div>
+        <a class="dsk-closing-brand" href="https://www.diyacollection.biz.id/">DIYA COLLECTION</a>
+        <p>Beauty Journal Diya Collection mengkurasi parfum dan kecantikan dengan bahasa editorial yang sederhana, jujur, dan mudah dipilih.</p>
+      </div>
+      <div>
+        <p class="dsk-kicker">Baca Kembali</p>
+        <div class="dsk-closing-links"><a href="#kuliah">Kuliah</a><a href="#kerja">Kerja</a><a href="#acara-spesial">Acara Spesial</a></div>
+      </div>
+    </div>
+    <div class="dsk-disclosure"><span>© 2027 Diya Collection</span><span>Tautan marketplace adalah tautan afiliasi. Harga dan stok mengikuti Shopee dan Blibli.</span></div>
+  </div>
+</footer>
+</div>
